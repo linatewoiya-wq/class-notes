@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>CSS Combinators</title>
+    <style>
+      /* decendant */
+      .decent p {
+        background-color: yellow;
+      }
+      /* child */
+      .child > p {
+        background-image: url("pexels-a-darmel-7862600.jpg");
+      }
+/*Next Sibling  */
+div + p { 
+    text-align: center;
+    border: 3px solid red;
+}
+    </style>
+  </head>
+  <body>
+    <h1>CSS Combinators</h1>
+    <p>Decendant (space)</p>
+    <p>Child (>)</p>
+    <p>Next sibling (+)</p>
+    <p>Subsequent sibling (~)</p>
+
+    <br />
+    <h2>Decendant</h2>
+    <div class="decent">
+      <p>paragraph 1 in the decendant div.</p>
+      <p>paragraph 2 in the decendant div.</p>
+      <p>paragraph 3 in the decendant div.</p>
+      <p>paragraph 4 in the decendant div.</p>
+    </div>
+
+    <p> This is a sibling comes after the parent div</p>
+
+    <br />
+    <h2>Child</h2>
+    <div class="Child">
+      <p>Paragaraph 1 in the div.</p>
+      <p>paragraph 2 in the div.</p>
+      <section>
+        <!-- not child but decendant -->
+        <p>Paragaraph 3 in the div (inside a section element).</p>
+      </section>
+      <p>Paragraph 4 in the div.</p>
+    </div>
+
+    
+    <p>This is a sibling comes after the parent div</p>
+  </body>
+</html>

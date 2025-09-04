@@ -1,0 +1,165 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Day 14</title>
+    <style>
+      /* css code */
+      a:link,
+      a:visited {
+        background-color: white;
+        color: black;
+        border: 2px solid yellow;
+        text-align: center;
+        text-decoration: none;
+        display: inline-block;
+        padding: 10px 20px;
+      }
+      a:hover,
+      a:active {
+        background-color: brown;
+        color: aqua;
+      }
+      /*Inline Dispaly */
+      li {
+        display: inline;
+      }
+      .color {
+        background-color: yellow;
+        text-transform: uppercase;
+      }
+      span {
+        display: block;
+      }
+      .hide {
+        display: none;
+      }
+      .hide2 {
+        visibility: hidden;
+      }
+      .div1 {
+        position: sticky;
+        top: 0;
+        padding: 10px;
+        border: 2px solid black;
+        background-color: green;
+      }
+      .p1 {
+        position: relative;
+        left: 50px;
+        border: 3px solid blue;
+      }
+      .box {
+        height: 100px;
+        width: 100px;
+        background-color: aqua;
+        color: black;
+        text-align: center;
+      }
+      #container {
+        position: fixed;
+        top: 80px;
+        left: 20px;
+      }
+      .p2 {
+        height: 300px;
+        width: 500px;
+        overflow: scroll;
+        padding-left: 150px;
+      }
+      .relative {
+        position: relative;
+        height: 400px;
+        width: 300px;
+        border: 3px solid yellow;
+      }
+      .absolute {
+        position: absolute;
+        height: 100px;
+        width: 200px;
+        border: 3px solid greenyellow;
+        top: 80px;
+        right: 0;
+      }
+    </style>
+  </head>
+  <body>
+    <h2>Css Links</h2>
+    <div>
+      <!-- css Links -->
+      <a href="https://inceptor.co.ke/" target="blank">school Website</a>
+    </div>
+    <div>
+      <h2>Display Property</h2>
+      <hr />
+      <div>
+        <h3>Inline property</h3>
+        <ul>
+          <li>Web Design</li>
+          <li>Networking</li>
+          <li>Computer Training</li>
+          <li>Cyber Security</li>
+          <li>Network Apps</li>
+        </ul>
+      </div>
+      <p>
+        A CSS framework is a pre-written collection of CSS code that helps
+        developers design websites
+        <span class="color">faster and more efficiently</span>. It includes
+        commonly used styles and layouts, so developers don’t have to write
+        everything from scratch.
+      </p>
+      <div>
+        <span> This is text 1</span> <span> This is text 2 </span>
+        <span> This is text 3</span><span> This is text 4 </span>
+      </div>
+      <h1 class="hide">This Heading will be hidden and aslo the space</h1>
+      <h1 class="hide2">This heading will be hidden but not the space</h1>
+      <h2>This Heading is not hidden</h2>
+    </div>
+    <div>
+      <h1>Css positioning</h1>
+      <div class="div1">
+        <p>
+          A CSS framework is a pre-written collection of CSS code that helps
+          developers design websites faster and more efficiently. It includes
+          commonly used styles and layouts, so developers don’t have to write
+          everything from scratch.
+        </p>
+      </div>
+
+      <p class="p1">
+        A CSS framework is a pre-written collection of CSS code that helps
+        developers design websites faster and more efficiently. It includes
+        commonly used styles and layouts, so developers don’t have to write
+        everything from scratch.
+      </p>
+
+      <p>
+        A CSS framework is a pre-written collection of CSS code that helps
+        developers design websites faster and more efficiently. It includes
+        commonly used styles and layouts, so developers don’t have to write
+      </p>
+
+      <div class="p2">
+        <p class="">
+          A CSS framework is a pre-written collection of CSS code that helps
+          developers design websites faster and more efficiently. It includes
+          commonly used styles and layouts, so developers don’t have to write
+          everything from scratch. A CSS framework is a pre-written collection
+          of CSS code that helps developers design websites faster and more
+          efficiently. It includes commonly used styles and layouts, so
+          developers don’t have to write everything from scratch. A CSS
+          framework is a
+        </p>
+        <div class="box" id="container">Box</div>
+      </div>
+    </div>
+
+    <div class="relative">
+      this div is positioned relative
+      <div class="absolute">This div is positioned absolute</div>
+    </div>
+  </body>
+</html>

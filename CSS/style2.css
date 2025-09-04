@@ -1,0 +1,55 @@
+p {
+  font-size: 18 pexels;
+}
+/* Element selector */
+h1 {
+  color: blue;
+  text-align: center;
+}
+p {
+  font-size: 18 px;
+}
+/* class selector */
+
+.text1 {
+  background-color: lime;
+  /* 0.0-1.0 */
+  opacity: 0.7;
+}
+
+/* id selector */
+#text2 {
+  background-color: lightcyan;
+}
+/* class selector */
+.text3 {
+  background-color: aqua;
+}
+
+/* id selector */
+#text4 {
+  background-color: black;
+  opacity: 0.5;
+}
+
+.text6 {
+  background-image: url("/pexels-a-darmel-7862600.jpg");
+}
+
+body {
+  background-color: bisque;
+  background-image: url("/pexels-thefullonmonet-17609305.jpg");
+}
+* {
+  color: rgb(0, 0, 255);
+}
+
+/* color codes 
+
+1.color name = Blue, Red, Green
+
+2.RGB Value = rgb(139, 169, 194
+
+3.HEX value = #CD5C5C
+
+*/

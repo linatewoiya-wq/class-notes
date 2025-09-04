@@ -1,0 +1,84 @@
+.container1 {
+  border-style: dashed;
+  border-radius: 1px;
+  border-color: blue;
+}
+
+.container2 {
+  /* border radius,color,style *(rcs) */
+  border: 10px green solid;
+}
+/* css margins 
+create spaces around elememnts
+*/
+
+.container1 {
+  margin-top: 100px;
+  margin-bottom: 50px;
+  margin-left: 30px;
+  margin-right: 30px;
+}
+
+.container2 {
+  /* margin top,right,bottom,left  (anticlockeise format,short handed method)*/
+  margin: 10px 80px 50px 80px;
+}
+
+/* css padding
+create space inside elements in containers or borders
+ */
+
+.container1 {
+  /* anticlockwise format for the short handed method */
+  padding-top: 50px;
+  padding-bottom: 50px;
+  padding-right: 80px;
+  padding-left: 80px;
+}
+
+.image-box {
+  border: 20px blue solid;
+  padding: 50px 70px 50px 70px;
+}
+
+/* css Table */
+
+h1,
+h2,
+h3,
+h4,
+h5 {
+  color: red;
+}
+
+table,
+th,
+td {
+  border: 1px solid yellow;
+  text-align: left;
+}
+
+table {
+  border-collapse: collapse;
+  width: 100%;
+}
+
+th,
+td {
+  padding-top: 20px;
+}
+
+/* Heading Background Color */
+th {
+  background-color: brown;
+  color: white;
+}
+
+/* Hoover Effect */
+tr:hover {
+  background-color: blue;
+}
+
+p:hover {
+  background-color: green;
+}

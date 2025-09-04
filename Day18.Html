@@ -1,0 +1,104 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Day 18</title>
+    <style>
+      /* unvisited Link */
+      a:link {
+        color: red;
+      }
+      /* visited link */
+      a:visited {
+        color: green;
+      }
+      a.highlight:hover {
+        color: brown;
+        font-size: 22px;
+      }
+      p.text {
+        display: none;
+        background-color: blueviolet;
+        padding: 20px;
+      }
+      div.message:hover p {
+        display: block;
+      }
+      /* first child */
+      p:first-child {
+        color: green;
+      }
+      /* first line */
+      p.text2::first-line {
+        color: blue;
+        font-variant: small-caps;
+      }
+      /* before element */
+      h1.heading::before {
+        content: url("icon.png");
+        padding-right: 20px;
+      }
+      /* marker element */
+      ::marker {
+        color: yellow;
+        font-size: 25px;
+      }
+      /* selection classes */
+      ::selection {
+        color: red;
+        background-color: yellow;
+      }
+    </style>
+  </head>
+  <body>
+    <h1>Pseudo Classess</h1>
+    <div>
+      <!-- Links -->
+      <a href="https://inceptor.co.ke/">My website</a>
+      <br />
+      <a class="highlight" href="https://inceptor.co.ke/">My website 2</a>
+    </div>
+  </body>
+  <div class="message">
+    select the text to show a message
+    <p class="text">Hello there my name is lina!!!!!</p>
+  </div>
+  <h1>:first-child class</h1>
+
+  <p>This is some text.</p>
+  <p>This is some text.</p>
+
+  <div>
+    <p>This is some text.</p>
+    <p>This is some text.</p>
+  </div>
+  <h1>Pseudo Elements</h1>
+  <div>
+    <p class="text2">
+      The required `alt` attribute for the `<img />` tag specifies an alternate
+      text for an image, if the age for some reaimson cannot be displayed. This
+      can be due to a slow connection, or an error in the `src` attribute, or if
+      the user uses a screen reader. the `src` attribute, or if the user uses a
+      screen reader. The required `alt` attribute for the `<img />` tag
+      specifies an alternate text for an image, if the age for some reaimson
+      cannot be displayed. This can be due to a slow connection, or an error in
+      the `src` attribute, or if the user uses a screen reader.
+      the `src` attribute, or if the user uses a screen reader.
+    </p>
+  </div>
+  <h1 class="heading">The image will appear before the h1</h1>
+  <br />
+  <!-- marker element -->
+  <ul>
+    <li>coffee</li>
+    <li>Tea</li>
+    <li>Milk</li>
+  </ul>
+
+  <ol>
+    <li>Firts</li>
+    <li>second</li>
+    <li>Third</li>
+  </ol>
+</html>

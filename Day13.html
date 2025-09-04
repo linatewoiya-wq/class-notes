@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Day 12</title>
+    <style>
+      .main {
+        border-radius: 5px;
+        background-color: grey;
+        padding: 20px;
+      }
+      input[type="text"],
+      select {
+        width: 100%;
+        padding: 12px 20px;
+        display: inline-block;
+        border: 1px solid black;
+        border-radius: 4px;
+        box-sizing: border-box;
+      }
+      input[type="submit"] {
+        width: 100%;
+        background-color: green;
+        color: white;
+        padding: 14px 20px;
+        margin: 8px 0;
+        border: none;
+        border-radius: 4px;
+        cursor: pointer;
+      }
+      input[type="submit"]:hover {
+        background-color: blueviolet;
+      }
+    </style>
+  </head>
+  <body>
+    <h1>Css Form</h1>
+    <div class="main">
+      <form action="">
+        <label for="">First Name</label>
+        <input type="text" placeholder="First Name" />
+        <label for="">Last Name</label>
+        <input type="text" placeholder="Last Name" />
+        <label for="">Course</label>
+        <select>
+          <option value="">Web Design</option>
+          <option value="">Android Apps</option>
+          <option value="">Digital Marketing</option>
+          <option value="">Video Production</option>
+        </select>
+        <input type="submit" />
+      </form>
+    </div>
+  </body>
+</html>

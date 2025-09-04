@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=h1, initial-scale=1.0" />
+    <title>Document</title>
+    <style>
+      .container {
+        position: relative;
+      }
+      .blackbox {
+        position: relative;
+        border: 2px solid black;
+        height: 100px;
+        margin: 30px;
+      }
+      .graybox {
+        position: absolute;
+        background-color: gray;
+        height: 60px;
+        width: 70%;
+        left: 50px;
+        top: 50px;
+      }
+      .greenbox {
+        position: absolute;
+        background-color: lightgreen;
+        width: 35%;
+        left: 270px;
+        top: -15px;
+        height: 100px;
+      }
+      .image1 {
+        position: absolute;
+        left: 0;
+        top: 0;
+        z-index: -1;
+      }
+      .image2 {
+        width: 170px;
+        height: 170px;
+        margin-left: 25px;
+        float: right;
+      }
+      .div1 {
+        background-color: red;
+        float: left;
+        padding: 15px;
+      }
+      .div2 {
+        background-color: yellow;
+        float: left;
+        padding: 15px;
+      }
+      .div3 {
+        background-color: green;
+        float: left;
+        padding: 15px;
+      }
+    </style>
+  </head>
+  <body>
+    <h1>overlapping Elements</h1>
+    <div class="container">
+      <div class="blackbox">Block Box</div>
+      <div class="graybox">Gray Box</div>
+      <div class="greenbox">Green Box</div>
+    </div>
+    <br />
+    <div>
+      <!-- Z Index applied -->
+      <h4>Heading</h4>
+      <img class="image1" src="./icon.png" alt="" />
+      <p>Because the image has a z-index, it will be behind the text</p>
+    </div>
+    <h1>Css Float</h1>
+    <div>
+      <!-- Float -->
+      <p>The image here will float on the right side of our screen</p>
+      <p>
+        <img class="image2" src="./pexels-a-darmel-7862600.jpg" alt="" />
+        A CSS framework is a pre-written collection of CSS code that helps
+        developers design websites faster and more efficiently. It includes
+        commonly used styles and layouts, so developers don’t have to write
+        everything from scratch. A CSS framework is a pre-written collection of
+        CSS code that helps developers design websites faster and more
+        efficiently. It includes commonly used styles and layouts, so developers
+        don’t have to write everything from scratch. A CSS framework is a
+        pre-written collection of CSS code that helps developers design websites
+        faster and more efficiently. It includes commonly used styles and
+        layouts, so developers don’t have to write everything from scratch.
+      </p>
+    </div>
+    <h2>Float Next To Each Other</h2>
+    <div>
+      <div class="div1">Box 1</div>
+      <div class="div2">Box 2</div>
+      <div class="div3">Box 3</div>
+    </div>
+  </body>
+</html>
